@@ -1,0 +1,80 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  dwc: "http://rs.tdwg.org/dwc/terms/"
+  po: "http://purl.obolibrary.org/obo/PO_"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/taxa/citrus-sinensis"
+"@type":
+  - "HypermediaAssetManifest"
+  - "SpeciesEmbodiment"
+  - "ecopunk:TaxonEmbodiment"
+schema_version: "yaml-ld-q42/v2"
+name: "citrus-sinensis"
+slug: "citrus-sinensis"
+title: "Citrus sinensis (Mill.) Pers., 1806 (Grafted Sweet Orange)"
+did: "did:q42:taxon:citrus_sinensis"
+domain: "biosphere"
+domestication_status: "grafted_chimera_cultivar"
+epistemic_zone: "empirical"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "production16"
+export_ai_tools: true
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+graft_chimera:
+  rootstock: "Poncirus trifoliata (Trifoliate Orange dwarfing Phytophthora-resistant rootstock)"
+  graft_union_organ: "PO:0009008"
+  graft_collar_height_m: 0.22
+  scion_cultivar: "Citrus sinensis (Mill.) Pers., 1806"
+biodiversity_identifiers:
+  scientific_name: "Citrus sinensis (Mill.) Pers., 1806"
+  family: "Rutaceae"
+  order: "Sapindales"
+  apc_concept_iri: "https://id.biodiversity.org.au/taxon/apni/51294026"
+  gbif_usage_key: 3190158
+  ala_occurrence_count: 175
+  austraits_doi: "https://doi.org/10.1038/s41597-021-01006-6"
+dimensions_si:
+  height_m: 4.2
+  canopy_width_m: 3.6
+  root_depth_m: 1.35
+  frame_mass_kg: 145.0
+  leaf_mass_per_area_g_m2: 138.0
+  seed_dry_mass_mg: 145.0
+twin_family_manifest:
+  sex_morphs: ["Hermaphroditic", "Monoecious", "DioeciousMale", "DioeciousFemale"]
+  lifecycle_stages:
+    - stage: "SeedOrSpore"
+      age_days: 30.0
+      scale: 0.05
+    - stage: "Juvenile"
+      age_days: 730.0
+      scale: 0.36
+    - stage: "Adult"
+      age_days: 3650.0
+      scale: 1.00
+    - stage: "Senescent"
+      age_days: 18250.0
+      scale: 1.12
+    - stage: "Deceased"
+      age_days: 29200.0
+      scale: 0.78
+  procedural_seed_cohorts: [101, 202, 303, 404, 505]
+representation_profiles:
+  - id: "film"
+    resource: "dist/citrus-sinensis-pbr.10d"
+  - id: "open_world_game"
+    resource: "dist/lods/lod0.10d"
+  - id: "cartoon"
+    resource: "dist/lods/lod1.10d"
+multiscale_strata:
+  L0_Continuum: "slga_rhizosphere_water_table_and_bedrock_horizon_m64"
+  L1_RigidArticulated: "skl2_subterranean_root_horizon_and_pipe_model_canopy_rig"
+  L2_SoftBodyFluid: "xpbd_terminal_foliar_spray_wind_and_perch_impulse"
+  L3_MolecularChemical: "terpenoids_lignin_cellulose_lma_138"
+  L4_CellularBiological: "cambium_xylem_phloem_and_mycorrhizal_hartig_net"
+  L5_EcologicalGeomorphic: "irrigated_orchard_cultivar"
+  L6_QuantumPhysics: "prospect_psii_exciton_coherence_par_nir_canopy_transfer"

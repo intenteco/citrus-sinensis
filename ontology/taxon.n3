@@ -1,0 +1,46 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dwc: <http://rs.tdwg.org/dwc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/taxa/citrus-sinensis>
+    a ecopunk:TaxonEmbodiment , dwc:Taxon ;
+    dwc:scientificName "Citrus sinensis (Mill.) Pers., 1806" ;
+    dwc:vernacularName "Grafted Sweet Orange" ;
+    dwc:family "Rutaceae" ;
+    dwc:order "Sapindales" ;
+    dwc:taxonConceptID <https://id.biodiversity.org.au/taxon/apni/51294026> ;
+    ecopunk:gbifUsageKey "3190158"^^xsd:integer ;
+    ecopunk:alaOccurrenceCount "175"^^xsd:integer ;
+    ecopunk:domesticationStatus "grafted_chimera_cultivar" ;
+    ecopunk:hasRootstock "Poncirus trifoliata (Trifoliate Orange dwarfing Phytophthora-resistant rootstock)" ;
+    ecopunk:hasGraftUnionOrgan <http://purl.obolibrary.org/obo/PO_0009008> ;
+    ecopunk:graftUnionHeightM "0.22"^^xsd:double ;
+    ecopunk:fireResponse "irrigated_orchard_cultivar" ;
+    ecopunk:maxHeightM "4.2"^^xsd:double ;
+    ecopunk:canopyWidthM "3.6"^^xsd:double ;
+    ecopunk:rootDepthM "1.35"^^xsd:double ;
+    ecopunk:leafMassPerAreaGm2 "138.0"^^xsd:double ;
+    ecopunk:leafDryMatterContentMgG "355.0"^^xsd:double ;
+    ecopunk:leafNitrogenMgG "26.5"^^xsd:double ;
+    ecopunk:seedDryMassMg "145.0"^^xsd:double ;
+    prov:wasDerivedFrom <https://doi.org/10.1038/s41597-021-01006-6> , <https://id.biodiversity.org.au/taxon/apni/51294026> .
+
+<https://ecopunk.org/entity/taxa/corvus-coronoides> ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/citrus-sinensis> .
+
+
+{
+    ?bird ecopunk:canPerchOnTaxon <https://ecopunk.org/entity/taxa/citrus-sinensis> ;
+          ecopunk:landsOnBough ?tree .
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/citrus-sinensis> .
+} => {
+    ?tree ecopunk:activatesMorph <https://ecopunk.org/entity/taxa/citrus-sinensis#morph_bough_perch_deflection> ;
+          ecopunk:emitsTopic <https://ecopunk.org/topic/bough_perch_impulse> .
+} .
+
+{
+    ?tree ecopunk:taxon <https://ecopunk.org/entity/taxa/citrus-sinensis> ;
+          ecopunk:plantedOnSlopedTerrain ?cell .
+} => {
+    ?tree ecopunk:enforcesSubterraneanRootBoundaryIK <https://ecopunk.org/entity/taxa/citrus-sinensis#joint_taproot_tip> .
+} .
