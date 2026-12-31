@@ -1,7 +1,7 @@
 {
   "slug": "citrus-sinensis",
   "root_kind": "eco-intent",
-  "local_path": "C:\\github\\eco-intent\\citrus-sinensis",
+  "local_path": "<workspace>\eco-intent\\citrus-sinensis",
   "target_github_repo": "https://github.com/intenteco/citrus-sinensis",
   "family_id": "flora_groundcover_herb",
   "batch_wave": "Wave 1 — IntentEco Groundcover & Catalog Taxa Completion",

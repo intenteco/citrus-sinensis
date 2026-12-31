@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 809152,
-    "path": "\\\\?\\C:\\github\\eco-intent\\citrus-sinensis\\dist\\citrus-sinensis.10d",
+    "path": "\\/?/<workspace>/eco-intent/citrus-sinensis/dist/citrus-sinensis.10d",
     "sha256": "93d0fd12d13a3606a421c6e526c47214ad6b3b81be4b27b2b728b7cbf0107b86"
   },
   "textures": {
