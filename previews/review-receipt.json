@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1023616,
-    "path": "\\\\?\\C:\\github\\eco-intent\\citrus-sinensis\\dist\\citrus-sinensis-pbr.10d",
+    "path": "citrus-sinensis/dist/citrus-sinensis-pbr.10d",
     "sha256": "fdb1173713db8b2ca39bcd7363f9345bf2653993c9164408f063d30f0eb021bf"
   },
   "textures": {
     "asset_key": "outputs/citrus-sinensis-pbr.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\citrus-sinensis\\dist\\citrus-sinensis.hmc",
+    "hmc_path": "citrus-sinensis/dist/citrus-sinensis.hmc",
     "hmc_sha256": "68669596a3cb4d8442c00adef1fd6abc023d8e8638e39f9f68134ee30d4f4af4",
     "requested": 0,
     "resident": 0
