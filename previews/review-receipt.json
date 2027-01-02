@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 9.099242210388184,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 978816,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\citrus-sinensis\\subd\\export\\citrus-sinensis-pbr.10d",
-    "sha256": "7f8bcae3b5f2629d0b0107a42b2052fec2ad42a44bcbc71a0000cd00fc05a9c0"
+    "bytes": 1023616,
+    "path": "\\\\?\\C:\\github\\eco-intent\\citrus-sinensis\\dist\\citrus-sinensis-pbr.10d",
+    "sha256": "fdb1173713db8b2ca39bcd7363f9345bf2653993c9164408f063d30f0eb021bf"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/citrus-sinensis-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\citrus-sinensis\\dist\\citrus-sinensis.hmc",
+    "hmc_sha256": "68669596a3cb4d8442c00adef1fd6abc023d8e8638e39f9f68134ee30d4f4af4",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4866531,
+      "bytes": 702771,
       "camera_distance_applied": 9.099242210388184,
       "camera_distance_requested": 9.099242210388184,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "dbf36562dfde1f37dc17fee9f0c479b46a6b2ed339aea1860fbd1838bf90c0c1",
-      "width": 2048
+      "height": 768,
+      "sha256": "8303bd9d5b2a93221f0314a70dc635f3d034fea215a5f6da9a863cdef97caeb3",
+      "width": 768
     },
     {
-      "bytes": 4845710,
+      "bytes": 698780,
       "camera_distance_applied": 9.099242210388184,
       "camera_distance_requested": 9.099242210388184,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "3c9b6aaa08abfdc54886c3034487403f6e3ef6d6b9f0befdb99d7be6f47da488",
-      "width": 2048
+      "height": 768,
+      "sha256": "4ba63ea5c418940f196a1d3ae5dc80d9accf798e690d3c9abdd1c702ebeab628",
+      "width": 768
     },
     {
-      "bytes": 4861245,
+      "bytes": 702412,
       "camera_distance_applied": 9.099242210388184,
       "camera_distance_requested": 9.099242210388184,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "b969010ae132bf96e553f00739f76ef21be9f468329fac150443b8802ae82c40",
-      "width": 2048
+      "height": 768,
+      "sha256": "e73e2b2587fdb968c71568848fe320c4107bafcd8b6d9d044f1d7a6e03fd1728",
+      "width": 768
     }
   ]
 }
